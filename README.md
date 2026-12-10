@@ -1,4 +1,4 @@
-<h1 align="center">🧱 Going ACF-free <a href="https://rollecode.github.io/wpsuomi2026-talk-slides/">&rarr; slides in your browser</a></h1>
+<h1 align="center">🧱 Going ACF-free · <a href="https://rollecode.github.io/wpsuomi2026-talk-slides/">&rarr; slides in your browser</a> · <a href="https://www.youtube.com/watch?v=iY1SeWQvqx8">► Talk in YouTube</a></h1>
 
 <p align="center">
   <strong>Replacing a plugin dependency with core WordPress. A talk for WP Suomi 2026.</strong>
